@@ -22,7 +22,7 @@
 
 ▶️ [**Watch Project Demo Video**](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk)
 
-*Google Drive access should be set to Anyone with the link – Viewer.*
+
 
 ---
 
