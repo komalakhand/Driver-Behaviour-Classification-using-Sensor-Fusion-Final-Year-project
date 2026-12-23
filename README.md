@@ -14,19 +14,15 @@
 
 ## 🚀 Live Demo
 
-**Explore the application:**
-
 👉 [Launch Driver Behaviour Classification](https://deeebd5708939e3c54.gradio.live)
 
 *Note: This is a temporary Gradio share link. It may expire after up to one week and requires the application to remain running on the host computer.*
 
 ## 🎥 Project Demo Video
 
-Watch the project demonstration to understand the application workflow, sensor analysis, and driver behaviour predictions.
+▶️ [**Watch Project Demo Video**](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk)
 
-▶️ **[Watch Project Demo Video](https://drive.google.com/file/d/1KMTKcSE927Nzse9Y-8uTltPXKUZUQth6/view?usp=drivesdk)**
-
-*Note: The Google Drive video should be shared with General Access set to "Anyone with the link" and the role set to Viewer.*
+*Google Drive access should be set to Anyone with the link – Viewer.*
 
 ---
 
@@ -41,8 +37,6 @@ An LSTM (Long Short-Term Memory) network processes sequential sensor data to cla
 - **Aggressive / Rare Driving**
 - **Moderate Driving**
 - **Normal / Safe Driving**
-
-The project combines sensor data processing, feature engineering, deep learning, and an interactive Gradio interface to demonstrate driver behaviour prediction.
 
 ## 🎯 Project Objectives
 
@@ -79,8 +73,6 @@ The project uses a labelled Comma2k19-derived driving dataset.
 
 ### Sensor Features
 
-The dataset includes multiple vehicle sensor measurements:
-
 - Vehicle Speed
 - Steering Angle
 - Wheel Speeds (Front Left, Front Right, Rear Left, Rear Right)
@@ -93,9 +85,7 @@ Additional engineered features include acceleration magnitude, gyroscope magnitu
 
 ## 🧠 Model Development
 
-Multiple deep learning architectures were evaluated during model development.
-
-### Models Evaluated
+Multiple deep learning architectures were evaluated:
 
 - Multi-Layer Perceptron (MLP)
 - 1D Convolutional Neural Network (CNN)
@@ -105,10 +95,6 @@ Multiple deep learning architectures were evaluated during model development.
 - CNN-LSTM
 
 ### Final Model: LSTM
-
-The LSTM model was selected for sequential driving behaviour classification.
-
-**Model Configuration**
 
 | Parameter | Value |
 |---|---|
@@ -142,8 +128,6 @@ The final LSTM model achieved the following reported held-out test results:
 
 ## ✨ Application Features
 
-The interactive Gradio application allows users to:
-
 - Select a driving segment from the available dataset.
 - Choose a starting frame index.
 - Process consecutive sensor frames.
@@ -159,14 +143,11 @@ Driver-Behaviour-Classification/
 ├── app.py
 ├── comma2k19 dataset with label.csv
 ├── Driver_Behaviour_Classification.ipynb.ipynb
-│
 ├── final_config.pkl
 ├── final_lstm_model.pt
 ├── final_scaler.pkl
-│
 ├── requirements.txt
 ├── README.md
-│
 └── screenshots/
     ├── dashboard_img_1.jpeg
     ├── dashboard_img_2.jpeg
@@ -216,43 +197,41 @@ Open the local Gradio URL displayed in your terminal, usually:
 http://127.0.0.1:7861
 ```
 
-For temporary public sharing, the application uses Gradio's `share=True` option.
-
 ## 📸 Project Screenshots
 
-This section contains visual results and analysis from the Driver Behaviour Classification using Sensor Fusion project.
+The following screenshots show the application dashboard, sensor analysis, model evaluation, and project setup.
 
 ### 1. Application Dashboard
 
-![Dashboard 1](screenshots/dashboard_img_1.jpeg)
+![Dashboard 1](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/dashboard_img_1.jpeg)
 
-![Dashboard 2](screenshots/dashboard_img_2.jpeg)
+![Dashboard 2](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/dashboard_img_2.jpeg)
 
-![Dashboard 3](screenshots/dashboard_img_3.jpeg)
+![Dashboard 3](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/dashboard_img_3.jpeg)
 
-![Dashboard 4](screenshots/dashboard_img_4.jpeg)
+![Dashboard 4](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/dashboard_img_4.jpeg)
 
 ### 2. Sensor Analysis
 
-![Sensors](screenshots/sensors.jpeg)
+![Sensors](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/sensors.jpeg)
 
-![Feature Distribution](screenshots/feature_distribution.jpeg)
+![Feature Distribution](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/feature_distribution.jpeg)
 
-![Feature Correlation Heatmap](screenshots/feature_correlation_heatmap.jpeg)
+![Feature Correlation Heatmap](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/feature_correlation_heatmap.jpeg)
 
 ### 3. Model Performance
 
-![Model Comparison](screenshots/model_comparision.jpeg)
+![Model Comparison](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/model_comparision.jpeg)
 
-![Micro F1 Score](screenshots/micro_f1.jpeg)
+![Micro F1 Score](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/micro_f1.jpeg)
 
-![Models Heatmap](screenshots/models_heatmap.jpeg)
+![Models Heatmap](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/models_heatmap.jpeg)
 
-![Training Loss Curve](screenshots/training_loss_curve.jpeg)
+![Training Loss Curve](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/training_loss_curve.jpeg)
 
 ### 4. Hardware / Project Setup
 
-![Project Setup](screenshots/pcb.jpeg)
+![Project Setup](https://raw.githubusercontent.com/nandinikarambe/Driver-Behaviour-Classification-using-Sensor-Fusion/main/screenshots/pcb.jpeg)
 
 ## 🔮 Future Enhancements
 
